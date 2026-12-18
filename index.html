@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoCode Studio — build websites without code</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+<div id="studio">
+  <header class="s-top">
+    <div class="s-logo" id="logoBtn" title="Your websites & templates"><b>◆</b> NoCode Studio</div>
+    <input id="projName" class="s-projname" title="Website name" spellcheck="false">
+    <div class="s-sep"></div>
+    <select id="pageSwitch" class="f-in s-pageswitch" title="Open a page"></select>
+    <div class="s-dev" id="devices">
+      <button data-dev="desktop" class="on" title="Computer">🖥</button>
+      <button data-dev="tablet" title="Tablet">▭</button>
+      <button data-dev="mobile" title="Phone">📱</button>
+    </div>
+    <div class="s-spacer"></div>
+    <span class="s-save" id="saveState">All changes saved</span>
+    <button class="btn btn-ghost btn-icon" id="undoBtn" title="Undo (Ctrl+Z)">↶</button>
+    <button class="btn btn-ghost btn-icon" id="redoBtn" title="Redo (Ctrl+Y)">↷</button>
+    <button class="btn" id="previewBtn" title="Try your website for real">▶ Preview</button>
+    <button class="btn btn-primary" id="publishBtn" title="Download your finished website">🚀 Publish</button>
+    <button class="btn btn-ghost btn-icon" id="menuBtn" title="More">⋯</button>
+  </header>
+  <div class="s-body">
+    <nav class="s-rail" id="rail">
+      <button data-tab="add" title="Add blocks"><i>＋</i>Add</button>
+      <button data-tab="layers" title="All blocks on this page"><i>☰</i>Layers</button>
+      <button data-tab="pages" title="Pages & routes"><i>📄</i>Pages</button>
+      <button data-tab="data" title="APIs & data"><i>🔌</i>Data</button>
+      <button data-tab="login" title="Login & sign-up"><i>🔐</i>Login</button>
+      <button data-tab="vars" title="Variables (app memory)"><i>🧠</i>Memory</button>
+      <button data-tab="theme" title="Colors & fonts"><i>🎨</i>Theme</button>
+      <span class="grow"></span>
+      <button data-tab="help" title="How it works"><i>?</i>Help</button>
+    </nav>
+    <aside class="s-left" id="leftPanel"></aside>
+    <main class="s-center">
+      <div class="s-canvasbar" id="canvasBar"></div>
+      <div class="s-canvas" id="canvasScroll">
+        <div class="s-frame" id="frame">
+          <div id="frameInner"><div id="canvasRoot"></div></div>
+          <div id="overlay"></div>
+        </div>
+      </div>
+    </main>
+    <aside class="s-right" id="rightPanel"></aside>
+  </div>
+</div>
+<script src="js/runtime.js"></script>
+<script src="js/library.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>
